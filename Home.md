@@ -1,10 +1,10 @@
 # SL-web
 Sequoyah Landscaping web
 
-[Dev url: sequoyahlandscaping.net](http://sequoyahlandscaping.net)
-Style guide:
-Light green: #94AA8A
-Darker Green: #59735C
-Gold: #A3820F
-Dk Gold: #41392C
+[Dev url: sequoyahlandscaping.net](http://sequoyahlandscaping.net)<br>
+**Style guide:**<br>
+Light green: #94AA8A<br>
+Darker Green: #59735C<br>
+Gold: #A3820F<br>
+Dk Gold: #41392C<br>
 
