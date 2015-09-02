@@ -1,7 +1,7 @@
 # SL-web
 Sequoyah Landscaping web
 
-Dev url sequoyahlandscaping.net
+[Dev url: sequoyahlandscaping.net](http://sequoyahlandscaping.net)
 Style guide:
 Light green: #94AA8A
 Darker Green: #59735C
